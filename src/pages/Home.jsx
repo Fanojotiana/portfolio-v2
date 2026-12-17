@@ -143,18 +143,18 @@ export default function Home() {
         </dl>
       </aside>
 
-      <div className="absolute inset-x-0 bottom-0 px-5 pb-16 md:px-10 md:pb-12">
-        <div data-ui className="max-w-3xl">
+      <div className="absolute inset-0 flex flex-col justify-end px-5 pb-16 pt-24 md:px-10 md:pb-12 md:pt-28">
+        <div data-ui>
           <p data-fade className="eyebrow mb-5">
             {profile.fullName} — {contact.country}
           </p>
-          <SplitTitle id="home-title" lines={['Développeur', 'web fullstack']} className="display text-[clamp(2.7rem,8.2vw,8rem)] font-medium uppercase" lineClassName="last:text-glow" />
-          <div data-line className="hairline mt-8 w-40" />
-          <p data-fade className="mt-6 max-w-xl text-[0.95rem] leading-relaxed text-star/75 md:text-base">
+          <SplitTitle id="home-title" lines={['Développeur', 'web fullstack']} className="display text-[clamp(2.4rem,min(8.2vw,11vh),8rem)] font-medium uppercase" lineClassName="last:text-glow" />
+          <div data-line className="hairline mt-[clamp(1rem,3vh,2rem)] w-40" />
+          <p data-fade className="mt-[clamp(1rem,3vh,1.5rem)] max-w-xl text-[0.95rem] leading-relaxed text-star/75 md:text-base">
             {profile.heroText.before} <span className="font-medium text-star">{profile.heroText.highlight}</span>
             {profile.heroText.after}
           </p>
-          <div data-fade className="mt-8 flex flex-wrap items-center gap-4">
+          <div data-fade className="mt-[clamp(1.25rem,3.5vh,2rem)] flex flex-wrap items-center gap-4">
             <button type="button" onClick={() => warpTo('/projets')} className="btn-cosmic">
               <span>Explorer mes projets</span>
               <svg width="18" height="10" viewBox="0 0 18 10" fill="none" aria-hidden="true">
@@ -174,7 +174,7 @@ export default function Home() {
           </div>
         </div>
 
-        <nav data-ui aria-label="Chapitres" className="no-scrollbar mt-10 hidden gap-8 overflow-x-auto border-t border-star/10 pt-5 md:flex">
+        <nav data-ui aria-label="Chapitres" className="no-scrollbar mt-10 hidden gap-8 overflow-x-auto border-t border-star/10 pt-5 md:flex [@media(max-height:760px)]:hidden">
           {ROUTES.slice(1).map((r, i) => (
             <a
               key={r.to}

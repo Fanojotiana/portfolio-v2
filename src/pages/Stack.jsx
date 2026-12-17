@@ -107,7 +107,7 @@ export default function Stack() {
           <p data-hero className="eyebrow">
             03 — Stack
           </p>
-          <SplitTitle lines={['Mon stack', 'de combat.']} className="display mt-5 text-[clamp(2.6rem,7vw,6.5rem)] font-medium" lineClassName="last:text-glow" />
+          <SplitTitle lines={['Mon stack', 'de combat.']} className="display mt-5 text-[clamp(2.4rem,min(7vw,10vh),6.5rem)] font-medium" lineClassName="last:text-glow" />
           <p data-hero className="mt-6 max-w-lg text-sm leading-relaxed text-star/75 md:text-base">
             {technos.text}
           </p>
