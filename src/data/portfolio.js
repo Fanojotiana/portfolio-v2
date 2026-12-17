@@ -163,7 +163,8 @@ const P = {
   portfolioV2: {
     title: "Portfolio v2",
     imageUrl: "/images/cards/portfolio-v2.jpg",
-    note: "En cours",
+    url: "https://fanojotianav2.vercel.app/projets",
+    github: "https://github.com/Fanojotiana/portfolio-v2",
     technologies: ["React", "Three.js", "React Three Fiber", "GSAP", "Tailwind"],
     description:
       "Nouvelle version de mon portfolio dans la direction artistique d'ASTRA : planète 3D en accueil, projets en mise en page éditoriale avec fiches détaillées, stack technique en orbite 3D, parcours en trajectoire animée et formulaire de contact. Animations réduites et mode allégé pour les appareils modestes.",
