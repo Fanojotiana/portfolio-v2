@@ -160,6 +160,15 @@ const P = {
       "Expérience web immersive d'astronomie en 3D : planète procédurale animée, système solaire interactif avec données NASA, voyage caméra vers galaxies et nébuleuses, laboratoire pour générer et exporter sa propre galaxie, et section éditoriale avec visualisations de données. Textures générées en code, transitions cinématiques, mode animations réduites et mode Lite adaptatif.",
     color: "#070916",
   },
+  portfolioV2: {
+    title: "Portfolio v2",
+    imageUrl: "/images/cards/portfolio-v2.jpg",
+    note: "En cours",
+    technologies: ["React", "Three.js", "React Three Fiber", "GSAP", "Tailwind"],
+    description:
+      "Nouvelle version de mon portfolio dans la direction artistique d'ASTRA : planète 3D en accueil, projets en mise en page éditoriale avec fiches détaillées, stack technique en orbite 3D, parcours en trajectoire animée et formulaire de contact. Animations réduites et mode allégé pour les appareils modestes.",
+    color: "#171B40",
+  },
   taskList: {
     title: "TaskList",
     imageUrl: "https://i.pinimg.com/736x/8a/b1/16/8ab116dc6875fa277128db80eb116a56.jpg",
@@ -258,7 +267,7 @@ const P = {
 };
 
 export const projectRows = [
-  { title: "Projets coup de cœur ❤️", projects: [P.astra, P.pharmastock, P.taskList, P.lambake, P.flight] },
+  { title: "Projets coup de cœur ❤️", projects: [P.astra, P.portfolioV2, P.pharmastock, P.taskList, P.lambake, P.flight] },
   { title: "Projets professionnels", projects: [P.bsmOnline, P.bsmRh, P.iAsa, P.winorwin, P.outscaller] },
   { title: "Projets personnels et académiques", projects: [P.school, P.jobsy] },
 ];
